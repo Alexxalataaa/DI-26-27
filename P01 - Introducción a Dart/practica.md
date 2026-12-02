@@ -66,3 +66,7 @@ El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por
 ### Tarea 4. Uso de `CommandRunner` en `cli`
 
 `main()` importa `CommandRunner`, le pasa los argumentos y espera a que termine `run()`. En este punto del tutorial, el programa se limita a mostrar los argumentos recibidos.
+
+### Tarea 5. Prueba de la aplicación
+
+`dart run bin/cli.dart wikipedia Computer_programming` mostró `CommandRunner received arguments: [wikipedia, Computer_programming]`. Sin argumentos mostró una lista vacía. `dart analyze` y la prueba existente también pasaron.
