@@ -33,3 +33,7 @@ El paquete se importa en `bin/cli.dart` con el alias `http`. El analizador marca
 ### Tarea 3. Petición a Wikipedia
 
 `getWikipediaArticle()` construye la URL y espera la respuesta con `await http.get()`. Devuelve el JSON si recibe un `200`, o un mensaje con el código HTTP si falla la petición.
+
+### Tarea 4. Integración de la búsqueda
+
+`searchWikipedia()` espera la respuesta de Wikipedia y muestra el JSON en la consola. Si el título está vacío o solo tiene espacios, el programa avisa antes de hacer la petición.
