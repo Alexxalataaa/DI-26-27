@@ -19,3 +19,9 @@ En `bin/cli.dart`, el saludo pasó a ser `Hello, Dart!` y se quitó el `import` 
 ### Tarea 2. Búsqueda de artículos
 
 `search` une las palabras del título con `join(' ')`. Si no se pasa un título, el programa lo pide y lee una línea con `stdin.readLineSync()`. Probé la búsqueda simulada con `Dart Programming` como argumento y con `Flutter Framework` escrito por teclado.
+
+## Lección 3. Código asíncrono
+
+### Tarea 1. Dependencia HTTP
+
+El paquete `http` se añadió a `pubspec.yaml` para poder hacer peticiones a la API de Wikipedia. `dart pub get` resuelve e instala las dependencias del proyecto.
