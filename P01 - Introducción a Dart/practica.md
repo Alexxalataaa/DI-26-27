@@ -46,3 +46,11 @@ El comando `search` pasa a llamarse `wikipedia`. La ayuda muestra el nuevo nombr
 
 - `dart run bin/cli.dart wikipedia "Dart_(programming_language)"` devolvió el JSON del artículo de Dart.
 - `dart run bin/cli.dart wikipedia` pidió el título. Al introducir `Flutter_(software)`, devolvió el JSON del artículo de Flutter.
+
+## Lección 4. Paquetes y bibliotecas
+
+### Tarea 1. Creación de `command_runner`
+
+Desde `dartpedia`, `dart create -t package command_runner` creó un paquete de biblioteca al lado de `cli`. Este paquete servirá para gestionar los argumentos de la terminal.
+
+La instalación de dependencias dio un error de permisos en la caché de Dart. Se resolvió con una caché temporal. Después, `dart analyze` y la prueba de la plantilla pasaron.
