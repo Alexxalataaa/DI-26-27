@@ -29,3 +29,7 @@ El paquete `http` se añadió a `pubspec.yaml` para poder hacer peticiones a la 
 ### Tarea 2. Importación de `http`
 
 El paquete se importa en `bin/cli.dart` con el alias `http`. El analizador marca el import como sin usar hasta que se añada la primera petición.
+
+### Tarea 3. Petición a Wikipedia
+
+`getWikipediaArticle()` construye la URL y espera la respuesta con `await http.get()`. Devuelve el JSON si recibe un `200`, o un mensaje con el código HTTP si falla la petición.
