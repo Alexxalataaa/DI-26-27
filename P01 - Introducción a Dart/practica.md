@@ -15,3 +15,7 @@ En `bin/cli.dart`, el saludo pasó a ser `Hello, Dart!` y se quitó el `import` 
 ### Tarea 1. Comandos de versión y ayuda
 
 `main` lee el primer argumento para elegir el comando. `version` muestra la versión `0.0.1`, guardada en una constante. `help`, los comandos desconocidos y la ejecución sin argumentos muestran el mensaje de `printUsage()`.
+
+### Tarea 2. Búsqueda de artículos
+
+`search` une las palabras del título con `join(' ')`. Si no se pasa un título, el programa lo pide y lee una línea con `stdin.readLineSync()`. Probé la búsqueda simulada con `Dart Programming` como argumento y con `Flutter Framework` escrito por teclado.
