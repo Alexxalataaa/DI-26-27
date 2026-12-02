@@ -25,3 +25,7 @@ En `bin/cli.dart`, el saludo pasó a ser `Hello, Dart!` y se quitó el `import` 
 ### Tarea 1. Dependencia HTTP
 
 El paquete `http` se añadió a `pubspec.yaml` para poder hacer peticiones a la API de Wikipedia. `dart pub get` resuelve e instala las dependencias del proyecto.
+
+### Tarea 2. Importación de `http`
+
+El paquete se importa en `bin/cli.dart` con el alias `http`. El analizador marca el import como sin usar hasta que se añada la primera petición.
