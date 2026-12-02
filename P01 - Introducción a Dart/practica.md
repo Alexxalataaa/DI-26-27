@@ -58,3 +58,7 @@ La instalación de dependencias dio un error de permisos en la caché de Dart. S
 ### Tarea 2. Clase `CommandRunner`
 
 El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por ahora, su método `run()` muestra los argumentos que recibe. Actualicé el ejemplo y eliminé la prueba de `Awesome`, que era de la plantilla.
+
+### Tarea 3. Dependencia local
+
+`cli` apunta a `../command_runner` en `pubspec.yaml`. También añadí `publish_to: none` porque la aplicación no se va a publicar en pub.dev. `dart pub get` resolvió la dependencia local y actualizó `pubspec.lock`.
