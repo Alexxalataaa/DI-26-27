@@ -41,3 +41,8 @@ El paquete se importa en `bin/cli.dart` con el alias `http`. El analizador marca
 ### Tarea 5. Comando `wikipedia`
 
 El comando `search` pasa a llamarse `wikipedia`. La ayuda muestra el nuevo nombre y `main` pasa a la búsqueda los argumentos que van después del comando.
+
+### Tarea 6. Pruebas desde la terminal
+
+- `dart run bin/cli.dart wikipedia "Dart_(programming_language)"` devolvió el JSON del artículo de Dart.
+- `dart run bin/cli.dart wikipedia` pidió el título. Al introducir `Flutter_(software)`, devolvió el JSON del artículo de Flutter.
