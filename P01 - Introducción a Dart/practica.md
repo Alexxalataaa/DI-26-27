@@ -54,3 +54,7 @@ El comando `search` pasa a llamarse `wikipedia`. La ayuda muestra el nuevo nombr
 Desde `dartpedia`, `dart create -t package command_runner` creó un paquete de biblioteca al lado de `cli`. Este paquete servirá para gestionar los argumentos de la terminal.
 
 La instalación de dependencias dio un error de permisos en la caché de Dart. Se resolvió con una caché temporal. Después, `dart analyze` y la prueba de la plantilla pasaron.
+
+### Tarea 2. Clase `CommandRunner`
+
+El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por ahora, su método `run()` muestra los argumentos que recibe. Actualicé el ejemplo y eliminé la prueba de `Awesome`, que era de la plantilla.
