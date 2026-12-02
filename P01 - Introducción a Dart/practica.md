@@ -9,3 +9,9 @@ El entorno de trabajo es macOS con VS Code y las extensiones de Flutter y Dart. 
 El proyecto de consola se creó con `dart create cli` dentro de `dartpedia`. Al ejecutarlo desde `cli`, el programa inicial mostraba `Hello world: 42!`.
 
 En `bin/cli.dart`, el saludo pasó a ser `Hello, Dart!` y se quitó el `import` de `calculate()`. La salida se comprobó ejecutando de nuevo el programa.
+
+## Lección 2. Interacción por consola
+
+### Tarea 1. Comandos de versión y ayuda
+
+`main` lee el primer argumento para elegir el comando. `version` muestra la versión `0.0.1`, guardada en una constante. `help`, los comandos desconocidos y la ejecución sin argumentos muestran el mensaje de `printUsage()`.
