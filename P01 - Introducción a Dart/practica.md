@@ -37,3 +37,7 @@ El paquete se importa en `bin/cli.dart` con el alias `http`. El analizador marca
 ### Tarea 4. Integración de la búsqueda
 
 `searchWikipedia()` espera la respuesta de Wikipedia y muestra el JSON en la consola. Si el título está vacío o solo tiene espacios, el programa avisa antes de hacer la petición.
+
+### Tarea 5. Comando `wikipedia`
+
+El comando `search` pasa a llamarse `wikipedia`. La ayuda muestra el nuevo nombre y `main` pasa a la búsqueda los argumentos que van después del comando.
