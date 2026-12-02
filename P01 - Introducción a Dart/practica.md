@@ -62,3 +62,7 @@ El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por
 ### Tarea 3. Dependencia local
 
 `cli` apunta a `../command_runner` en `pubspec.yaml`. También añadí `publish_to: none` porque la aplicación no se va a publicar en pub.dev. `dart pub get` resolvió la dependencia local y actualizó `pubspec.lock`.
+
+### Tarea 4. Uso de `CommandRunner` en `cli`
+
+`main()` importa `CommandRunner`, le pasa los argumentos y espera a que termine `run()`. En este punto del tutorial, el programa se limita a mostrar los argumentos recibidos.
