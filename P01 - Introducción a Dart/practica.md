@@ -70,3 +70,9 @@ El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por
 ### Tarea 5. Prueba de la aplicación
 
 `dart run bin/cli.dart wikipedia Computer_programming` mostró `CommandRunner received arguments: [wikipedia, Computer_programming]`. Sin argumentos mostró una lista vacía. `dart analyze` y la prueba existente también pasaron.
+
+## Lección 5. Clases y objetos
+
+### Tarea 1. Tipos de opciones
+
+`OptionType` distingue entre un indicador booleano (`flag`) y una opción que recibe un valor (`option`).
