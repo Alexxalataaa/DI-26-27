@@ -88,3 +88,7 @@ Cada opción tiene un nombre y un tipo. El texto de ayuda y la abreviatura son o
 ### Tarea 4. Exportación de los modelos
 
 Añadí `arguments.dart` a las exportaciones de `command_runner.dart` para poder usar estos tipos desde `cli`.
+
+### Tarea 5. Prueba desde `cli`
+
+`dart run bin/cli.dart` mostró `Defined option: verbose` y `Usage: -v,--verbose: Display extra logging information.` El análisis de los dos paquetes y la prueba existente de `cli` pasaron.
