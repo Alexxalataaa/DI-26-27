@@ -106,3 +106,7 @@ Añadí `arguments.dart` a las exportaciones de `command_runner.dart` para poder
 ### Tarea 3. Actualización de `CommandRunner`
 
 El runner registra los comandos por nombre y ejecuta el que coincida con el primer argumento.
+
+### Tarea 4. Comando `help`
+
+`HelpCommand` reúne la línea de uso general y la descripción de los comandos registrados. También actualicé el ejemplo del paquete para que muestre la ayuda.
