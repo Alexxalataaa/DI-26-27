@@ -80,3 +80,7 @@ El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por
 ### Tarea 2. Clase `Option`
 
 Cada opción tiene un nombre y un tipo. El texto de ayuda y la abreviatura son opcionales. El getter `usage` monta la línea de ayuda según los datos de la opción.
+
+### Tarea 3. Clase `ArgResults`
+
+`ArgResults` guarda el comando, su argumento y los valores de las opciones. `getOption()` permite buscar por nombre o abreviatura y devuelve la opción junto a su valor.
