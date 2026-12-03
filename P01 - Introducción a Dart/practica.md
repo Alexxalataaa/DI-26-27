@@ -220,3 +220,7 @@ Guardé los tres ejemplos del tutorial en `test/test_data`: el resumen de Dart, 
 ### Tarea 4. Pruebas de los modelos
 
 Las pruebas comprueban el título canónico del resumen, el título y el extracto de Cat y que OpenSearch empareja correctamente los títulos con sus enlaces.
+
+### Tarea 5. Ejecución de las pruebas
+
+Desde `wikipedia`, `dart test` pasó las tres pruebas nuevas y la de la plantilla. `dart analyze` tampoco encontró problemas.
