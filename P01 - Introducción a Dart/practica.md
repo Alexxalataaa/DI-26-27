@@ -114,3 +114,7 @@ El runner registra los comandos por nombre y ejecuta el que coincida con el prim
 ### Tarea 5. Conexión con `cli`
 
 `main()` registra `HelpCommand` y espera a que `CommandRunner` termine de procesar los argumentos.
+
+### Tarea 6. Prueba en la terminal
+
+`dart run bin/cli.dart help` mostró la línea de uso y la descripción de `help`. El análisis de los dos paquetes y la prueba existente de `cli` pasaron. El manejo de entradas vacías queda para la lección 7.
