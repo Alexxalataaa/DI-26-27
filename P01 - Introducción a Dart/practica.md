@@ -158,3 +158,9 @@ Exporté `console.dart` desde `command_runner.dart` para usar los colores y la e
 ### Tarea 4. Ejemplo `echo`
 
 `echo "hello world goodbye"` mostró las palabras en azul claro, amarillo y rojo. También comprobé que `-b` pone todo el texto en azul y que el comando avisa si falta el texto.
+
+## Lección 9. Mejoras en la consola
+
+### Tarea 1. Ayuda detallada
+
+`help` monta la salida con `StringBuffer`. Con `--verbose` muestra el detalle de todos los comandos y con `--command` muestra el de uno solo.
