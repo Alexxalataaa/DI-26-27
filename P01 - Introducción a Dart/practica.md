@@ -132,3 +132,7 @@ El runner comprueba el comando y sus opciones antes de ejecutarlo. Si detecta un
 ### Tarea 3. Mensajes en la consola
 
 La aplicación pasa `print` como callback para mostrar el mensaje cuando el runner captura una excepción.
+
+### Tarea 4. Exportación de la excepción
+
+`ArgumentException` se puede importar desde la biblioteca pública de `command_runner`.
