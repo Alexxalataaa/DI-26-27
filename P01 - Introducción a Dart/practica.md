@@ -238,3 +238,7 @@ Implementé la búsqueda, los resúmenes por título y al azar, y la consulta de
 ### Tarea 3. Exportación de la API
 
 `wikipedia.dart` exporta las funciones y los modelos para que se puedan usar desde `cli`.
+
+### Tarea 4. Pruebas
+
+Eliminé la prueba de `calculate()` de la plantilla. `dart test` pasó las tres pruebas de modelos y comprobé las cuatro consultas contra Wikipedia. También probé con respuestas simuladas el tratamiento de un `404` y de un JSON con formato inesperado.
