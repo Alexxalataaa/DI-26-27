@@ -256,3 +256,7 @@ Añadí el paquete local `wikipedia` y la dependencia `logging`. El workspace re
 ### Tarea 3. Comando `search`
 
 `search` muestra los títulos y sus enlaces. Con `--im-feeling-lucky` también muestra el resumen del primer resultado. Si falta el término, el comando muestra un aviso.
+
+### Tarea 4. Comando `article`
+
+`article` muestra hasta 500 palabras del extracto. Si no se indica un título, usa `cat`. Cuando no hay coincidencias, muestra un aviso.
