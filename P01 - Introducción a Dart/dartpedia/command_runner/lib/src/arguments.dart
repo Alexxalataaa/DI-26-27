@@ -1,3 +1,8 @@
+import 'dart:async';
+import 'dart:collection';
+
+import 'command_runner_base.dart';
+
 abstract class CliElement {
   String get name;
   String? get help;
@@ -39,8 +44,63 @@ class Option extends CliElement {
   }
 }
 
+abstract class Command extends CliElement {
+  String get description;
+  bool get requiresArgument => false;
+
+  late CommandRunner runner;
+
+  @override
+  String? help;
+  @override
+  String? defaultValue;
+  @override
+  String? valueHelp;
+
+  final Set<Option> _options = {};
+
+  UnmodifiableSetView<Option> get options => UnmodifiableSetView(_options);
+
+  void addFlag(String name, {String? help, String? abbr, String? valueHelp}) {
+    _options.add(
+      Option(
+        name,
+        type: OptionType.flag,
+        help: help,
+        abbr: abbr,
+        defaultValue: false,
+        valueHelp: valueHelp,
+      ),
+    );
+  }
+
+  void addOption(
+    String name, {
+    String? help,
+    String? abbr,
+    String? defaultValue,
+    String? valueHelp,
+  }) {
+    _options.add(
+      Option(
+        name,
+        type: OptionType.option,
+        help: help,
+        abbr: abbr,
+        defaultValue: defaultValue,
+        valueHelp: valueHelp,
+      ),
+    );
+  }
+
+  FutureOr<Object?> run(ArgResults args);
+
+  @override
+  String get usage => '$name:  $description';
+}
+
 class ArgResults {
-  String? command;
+  Command? command;
   String? commandArg;
   Map<Option, Object?> options = {};
 

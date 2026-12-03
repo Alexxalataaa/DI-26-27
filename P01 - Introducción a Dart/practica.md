@@ -98,3 +98,7 @@ Añadí `arguments.dart` a las exportaciones de `command_runner.dart` para poder
 ### Tarea 1. Clase `CliElement`
 
 `CliElement` reúne las propiedades comunes de opciones y comandos. `Option` hereda de esta clase y define cómo se muestra su ayuda.
+
+### Tarea 2. Clase `Command`
+
+`Command` también hereda de `CliElement` y permite registrar opciones y flags. `ArgResults` pasa a guardar el objeto `Command` encontrado.
