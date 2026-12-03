@@ -124,3 +124,7 @@ El runner registra los comandos por nombre y ejecuta el que coincida con el prim
 ### Tarea 1. Excepción de argumentos
 
 `ArgumentException` amplía `FormatException` y puede guardar el comando y el argumento que provocaron el error.
+
+### Tarea 2. Validación en `CommandRunner`
+
+El runner comprueba el comando y sus opciones antes de ejecutarlo. Si detecta una entrada incorrecta, pasa la excepción a `onError` o la propaga si no hay callback.
