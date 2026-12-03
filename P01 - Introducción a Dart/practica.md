@@ -248,3 +248,7 @@ Eliminé la prueba de `calculate()` de la plantilla. `dart test` pasó las tres 
 ### Tarea 1. Dependencias de `cli`
 
 Añadí el paquete local `wikipedia` y la dependencia `logging`. El workspace resolvió `logging` en la versión `1.3.0`.
+
+### Tarea 2. Registro en un archivo
+
+`initFileLogger()` escribe los avisos y errores en un archivo por día dentro de `cli/logs`. Añadí esa carpeta a `.gitignore` porque se genera al ejecutar la aplicación.
