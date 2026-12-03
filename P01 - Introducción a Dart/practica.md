@@ -230,3 +230,7 @@ Desde `wikipedia`, `dart test` pasó las tres pruebas nuevas y la de la plantill
 ### Tarea 1. Dependencia HTTP
 
 Añadí `http` a las dependencias de `wikipedia`. El workspace ya tenía la versión `1.6.0` en el archivo de bloqueo.
+
+### Tarea 2. Peticiones a la API
+
+Implementé la búsqueda, los resúmenes por título y al azar, y la consulta del extracto de un artículo. Las peticiones comparten la lectura del JSON y lanzan `HttpException` si el servidor devuelve un estado distinto de `200`. Una consulta inicial recibió un `403`; las pruebas en directo funcionaron con un `User-Agent` que identifica el proyecto.
