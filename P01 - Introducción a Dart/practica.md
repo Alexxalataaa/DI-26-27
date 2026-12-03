@@ -208,3 +208,7 @@ El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolut
 ### Tarea 1. Dependencia de pruebas
 
 `wikipedia` ya tenía `test` en `dev_dependencies`. Comprobé con `dart pub get` que el workspace resuelve la versión `1.33.0`.
+
+### Tarea 2. Archivo de pruebas
+
+Preparé `test/model_test.dart` con las importaciones de los modelos y las rutas a los datos de ejemplo.
