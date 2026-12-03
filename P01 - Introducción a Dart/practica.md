@@ -76,3 +76,7 @@ El paquete exporta la clase `CommandRunner` desde `lib/command_runner.dart`. Por
 ### Tarea 1. Tipos de opciones
 
 `OptionType` distingue entre un indicador booleano (`flag`) y una opción que recibe un valor (`option`).
+
+### Tarea 2. Clase `Option`
+
+Cada opción tiene un nombre y un tipo. El texto de ayuda y la abreviatura son opcionales. El getter `usage` monta la línea de ayuda según los datos de la opción.
