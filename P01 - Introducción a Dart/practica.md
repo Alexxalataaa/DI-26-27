@@ -140,3 +140,9 @@ La aplicación pasa `print` como callback para mostrar el mensaje cuando el runn
 ### Tarea 5. Pruebas desde la terminal
 
 `invalid_command` mostró el mensaje esperado. También comprobé opciones desconocidas, valores que faltan, varios argumentos y la ejecución sin argumentos. `help` siguió funcionando.
+
+## Lección 8. Enumeraciones y extensiones
+
+### Tarea 1. Colores de la consola
+
+`ConsoleColor` guarda los valores RGB y genera los códigos ANSI para el texto y el fondo. `write()` permite mostrar el texto línea a línea con una pausa.
