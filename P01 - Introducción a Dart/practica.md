@@ -242,3 +242,9 @@ Implementé la búsqueda, los resúmenes por título y al azar, y la consulta de
 ### Tarea 4. Pruebas
 
 Eliminé la prueba de `calculate()` de la plantilla. `dart test` pasó las tres pruebas de modelos y comprobé las cuatro consultas contra Wikipedia. También probé con respuestas simuladas el tratamiento de un `404` y de un JSON con formato inesperado.
+
+## Lección 13. Registro de eventos
+
+### Tarea 1. Dependencias de `cli`
+
+Añadí el paquete local `wikipedia` y la dependencia `logging`. El workspace resolvió `logging` en la versión `1.3.0`.
