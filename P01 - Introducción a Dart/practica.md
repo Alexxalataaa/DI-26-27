@@ -110,3 +110,7 @@ El runner registra los comandos por nombre y ejecuta el que coincida con el prim
 ### Tarea 4. Comando `help`
 
 `HelpCommand` reúne la línea de uso general y la descripción de los comandos registrados. También actualicé el ejemplo del paquete para que muestre la ayuda.
+
+### Tarea 5. Conexión con `cli`
+
+`main()` registra `HelpCommand` y espera a que `CommandRunner` termine de procesar los argumentos.
