@@ -186,3 +186,7 @@ Creé `wikipedia` junto a `cli` y `command_runner`. Eliminé el ejecutable de la
 ### Tarea 2. Workspace de Dart
 
 El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolution: workspace` y las dependencias se resuelven con un único `pubspec.lock` en la raíz de `dartpedia`.
+
+### Tarea 3. Clase `Summary`
+
+`Summary.fromJson()` convierte el resumen de Wikipedia en un objeto con sus títulos, extractos y datos de idioma. La URL y la descripción pueden faltar.
