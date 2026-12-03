@@ -198,3 +198,7 @@ El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolut
 ### Tarea 5. Clase `Article`
 
 `Article.listFromJson()` lee el título y el extracto de las páginas de la respuesta. `toJson()` permite volver a convertir esos datos a JSON.
+
+### Tarea 6. Clase `SearchResults`
+
+`SearchResults` guarda el término buscado y empareja cada título con su URL. Probé los cuatro modelos con JSON válido y con datos incompletos o de tipo incorrecto. El análisis del workspace y las pruebas existentes pasaron.
