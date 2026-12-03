@@ -264,3 +264,7 @@ Añadí el paquete local `wikipedia` y la dependencia `logging`. El workspace re
 ### Tarea 5. Conexión con la aplicación
 
 Exporté los comandos y el logger desde `cli.dart`. La aplicación registra `help`, `search` y `article` en `CommandRunner`. También retiré la prueba de la plantilla.
+
+### Tarea 6. Pruebas desde la terminal
+
+Probé la búsqueda normal y con resumen, la consulta del artículo de Dart y el artículo por defecto. Ejecuté `search` sin término y comprobé que el aviso aparecía en la consola y en el archivo de registro. El análisis del workspace y las tres pruebas de `wikipedia` pasaron.
