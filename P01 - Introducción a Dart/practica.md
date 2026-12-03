@@ -136,3 +136,7 @@ La aplicación pasa `print` como callback para mostrar el mensaje cuando el runn
 ### Tarea 4. Exportación de la excepción
 
 `ArgumentException` se puede importar desde la biblioteca pública de `command_runner`.
+
+### Tarea 5. Pruebas desde la terminal
+
+`invalid_command` mostró el mensaje esperado. También comprobé opciones desconocidas, valores que faltan, varios argumentos y la ejecución sin argumentos. `help` siguió funcionando.
