@@ -224,3 +224,9 @@ Las pruebas comprueban el título canónico del resumen, el título y el extract
 ### Tarea 5. Ejecución de las pruebas
 
 Desde `wikipedia`, `dart test` pasó las tres pruebas nuevas y la de la plantilla. `dart analyze` tampoco encontró problemas.
+
+## Lección 12. Consultas a Wikipedia
+
+### Tarea 1. Dependencia HTTP
+
+Añadí `http` a las dependencias de `wikipedia`. El workspace ya tenía la versión `1.6.0` en el archivo de bloqueo.
