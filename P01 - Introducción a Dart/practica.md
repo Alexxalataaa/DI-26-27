@@ -172,3 +172,7 @@ Exporté `console.dart` desde `command_runner.dart` para usar los colores y la e
 ### Tarea 3. Salida de `cli`
 
 Conecté `onOutput` con `write()` para que la aplicación muestre la ayuda línea a línea con una pausa.
+
+### Tarea 4. Pruebas desde la terminal
+
+Probé la ayuda básica, `help --verbose` y `help --command help`. Comprobé que se muestran las opciones y que pedir ayuda para un comando desconocido da un mensaje de error.
