@@ -260,3 +260,7 @@ Añadí el paquete local `wikipedia` y la dependencia `logging`. El workspace re
 ### Tarea 4. Comando `article`
 
 `article` muestra hasta 500 palabras del extracto. Si no se indica un título, usa `cat`. Cuando no hay coincidencias, muestra un aviso.
+
+### Tarea 5. Conexión con la aplicación
+
+Exporté los comandos y el logger desde `cli.dart`. La aplicación registra `help`, `search` y `article` en `CommandRunner`. También retiré la prueba de la plantilla.
