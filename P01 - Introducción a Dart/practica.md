@@ -92,3 +92,9 @@ Añadí `arguments.dart` a las exportaciones de `command_runner.dart` para poder
 ### Tarea 5. Prueba desde `cli`
 
 `dart run bin/cli.dart` mostró `Defined option: verbose` y `Usage: -v,--verbose: Display extra logging information.` El análisis de los dos paquetes y la prueba existente de `cli` pasaron.
+
+## Lección 6. Herencia y clases abstractas
+
+### Tarea 1. Clase `CliElement`
+
+`CliElement` reúne las propiedades comunes de opciones y comandos. `Option` hereda de esta clase y define cómo se muestra su ayuda.
