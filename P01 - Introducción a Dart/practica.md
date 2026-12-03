@@ -118,3 +118,9 @@ El runner registra los comandos por nombre y ejecuta el que coincida con el prim
 ### Tarea 6. Prueba en la terminal
 
 `dart run bin/cli.dart help` mostró la línea de uso y la descripción de `help`. El análisis de los dos paquetes y la prueba existente de `cli` pasaron. El manejo de entradas vacías queda para la lección 7.
+
+## Lección 7. Manejo de errores
+
+### Tarea 1. Excepción de argumentos
+
+`ArgumentException` amplía `FormatException` y puede guardar el comando y el argumento que provocaron el error.
