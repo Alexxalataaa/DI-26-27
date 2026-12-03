@@ -182,3 +182,7 @@ Probé la ayuda básica, `help --verbose` y `help --command help`. Comprobé que
 ### Tarea 1. Paquete `wikipedia`
 
 Creé `wikipedia` junto a `cli` y `command_runner`. Eliminé el ejecutable de la plantilla porque el paquete se usará como biblioteca.
+
+### Tarea 2. Workspace de Dart
+
+El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolution: workspace` y las dependencias se resuelven con un único `pubspec.lock` en la raíz de `dartpedia`.
