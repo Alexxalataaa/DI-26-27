@@ -176,3 +176,9 @@ Conecté `onOutput` con `write()` para que la aplicación muestre la ayuda líne
 ### Tarea 4. Pruebas desde la terminal
 
 Probé la ayuda básica, `help --verbose` y `help --command help`. Comprobé que se muestran las opciones y que pedir ayuda para un comando desconocido da un mensaje de error.
+
+## Lección 10. Datos en JSON
+
+### Tarea 1. Paquete `wikipedia`
+
+Creé `wikipedia` junto a `cli` y `command_runner`. Eliminé el ejecutable de la plantilla porque el paquete se usará como biblioteca.
