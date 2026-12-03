@@ -84,3 +84,7 @@ Cada opción tiene un nombre y un tipo. El texto de ayuda y la abreviatura son o
 ### Tarea 3. Clase `ArgResults`
 
 `ArgResults` guarda el comando, su argumento y los valores de las opciones. `getOption()` permite buscar por nombre o abreviatura y devuelve la opción junto a su valor.
+
+### Tarea 4. Exportación de los modelos
+
+Añadí `arguments.dart` a las exportaciones de `command_runner.dart` para poder usar estos tipos desde `cli`.
