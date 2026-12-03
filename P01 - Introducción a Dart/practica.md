@@ -102,3 +102,7 @@ Añadí `arguments.dart` a las exportaciones de `command_runner.dart` para poder
 ### Tarea 2. Clase `Command`
 
 `Command` también hereda de `CliElement` y permite registrar opciones y flags. `ArgResults` pasa a guardar el objeto `Command` encontrado.
+
+### Tarea 3. Actualización de `CommandRunner`
+
+El runner registra los comandos por nombre y ejecuta el que coincida con el primer argumento.
