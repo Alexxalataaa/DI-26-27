@@ -190,3 +190,7 @@ El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolut
 ### Tarea 3. Clase `Summary`
 
 `Summary.fromJson()` convierte el resumen de Wikipedia en un objeto con sus títulos, extractos y datos de idioma. La URL y la descripción pueden faltar.
+
+### Tarea 4. Clase `TitlesSet`
+
+`TitlesSet` reúne el título canónico, el normalizado y el que se muestra al usuario. El constructor comprueba que los tres vengan como texto.
