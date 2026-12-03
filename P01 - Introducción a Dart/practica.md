@@ -252,3 +252,7 @@ Añadí el paquete local `wikipedia` y la dependencia `logging`. El workspace re
 ### Tarea 2. Registro en un archivo
 
 `initFileLogger()` escribe los avisos y errores en un archivo por día dentro de `cli/logs`. Añadí esa carpeta a `.gitignore` porque se genera al ejecutar la aplicación.
+
+### Tarea 3. Comando `search`
+
+`search` muestra los títulos y sus enlaces. Con `--im-feeling-lucky` también muestra el resumen del primer resultado. Si falta el término, el comando muestra un aviso.
