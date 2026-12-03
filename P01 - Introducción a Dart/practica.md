@@ -150,3 +150,7 @@ La aplicación pasa `print` como callback para mostrar el mensaje cuando el runn
 ### Tarea 2. Extensión de `String`
 
 `TextRenderUtils` añade colores para títulos, instrucciones y errores. También permite repartir el texto en líneas sin cortar las palabras.
+
+### Tarea 3. Exportación de las utilidades
+
+Exporté `console.dart` desde `command_runner.dart` para usar los colores y la extensión desde el ejemplo.
