@@ -194,3 +194,7 @@ El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolut
 ### Tarea 4. Clase `TitlesSet`
 
 `TitlesSet` reúne el título canónico, el normalizado y el que se muestra al usuario. El constructor comprueba que los tres vengan como texto.
+
+### Tarea 5. Clase `Article`
+
+`Article.listFromJson()` lee el título y el extracto de las páginas de la respuesta. `toJson()` permite volver a convertir esos datos a JSON.
