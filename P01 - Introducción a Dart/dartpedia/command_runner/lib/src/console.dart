@@ -30,3 +30,27 @@ enum ConsoleColor {
   String applyForeground(String text) => '$enableForeground$text$reset';
   String applyBackground(String text) => '$enableBackground$text$reset';
 }
+
+extension TextRenderUtils on String {
+  String get errorText => ConsoleColor.red.applyForeground(this);
+  String get instructionText => ConsoleColor.yellow.applyForeground(this);
+  String get titleText => ConsoleColor.lightBlue.applyForeground(this);
+
+  List<String> splitLinesByLength(int length) {
+    if (length < 1) {
+      throw ArgumentError.value(length, 'length', 'Must be positive');
+    }
+    final lines = <String>[];
+    final line = StringBuffer();
+    for (final word in trim().split(RegExp(r'\s+'))) {
+      if (line.isNotEmpty && line.length + 1 + word.length > length) {
+        lines.add(line.toString());
+        line.clear();
+      }
+      if (line.isNotEmpty) line.write(' ');
+      line.write(word);
+    }
+    lines.add(line.toString());
+    return lines;
+  }
+}

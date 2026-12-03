@@ -146,3 +146,7 @@ La aplicación pasa `print` como callback para mostrar el mensaje cuando el runn
 ### Tarea 1. Colores de la consola
 
 `ConsoleColor` guarda los valores RGB y genera los códigos ANSI para el texto y el fondo. `write()` permite mostrar el texto línea a línea con una pausa.
+
+### Tarea 2. Extensión de `String`
+
+`TextRenderUtils` añade colores para títulos, instrucciones y errores. También permite repartir el texto en líneas sin cortar las palabras.
