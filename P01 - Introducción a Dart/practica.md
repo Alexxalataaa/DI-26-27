@@ -202,3 +202,9 @@ El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolut
 ### Tarea 6. Clase `SearchResults`
 
 `SearchResults` guarda el término buscado y empareja cada título con su URL. Probé los cuatro modelos con JSON válido y con datos incompletos o de tipo incorrecto. El análisis del workspace y las pruebas existentes pasaron.
+
+## Lección 11. Pruebas de deserialización
+
+### Tarea 1. Dependencia de pruebas
+
+`wikipedia` ya tenía `test` en `dev_dependencies`. Comprobé con `dart pub get` que el workspace resuelve la versión `1.33.0`.
