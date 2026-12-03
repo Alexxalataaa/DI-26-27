@@ -212,3 +212,7 @@ El `pubspec.yaml` de `dartpedia` agrupa los tres paquetes. Cada uno usa `resolut
 ### Tarea 2. Archivo de pruebas
 
 Preparé `test/model_test.dart` con las importaciones de los modelos y las rutas a los datos de ejemplo.
+
+### Tarea 3. Datos JSON
+
+Guardé los tres ejemplos del tutorial en `test/test_data`: el resumen de Dart, el extracto de Cat y la respuesta de OpenSearch. Así las pruebas se pueden repetir sin consultar la API.
