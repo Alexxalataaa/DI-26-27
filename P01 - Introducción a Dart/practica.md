@@ -168,3 +168,7 @@ Exporté `console.dart` desde `command_runner.dart` para usar los colores y la e
 ### Tarea 2. Callback `onOutput`
 
 `CommandRunner` puede entregar el resultado a un callback. Si no se configura, sigue usando `print`.
+
+### Tarea 3. Salida de `cli`
+
+Conecté `onOutput` con `write()` para que la aplicación muestre la ayuda línea a línea con una pausa.
