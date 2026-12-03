@@ -164,3 +164,7 @@ Exporté `console.dart` desde `command_runner.dart` para usar los colores y la e
 ### Tarea 1. Ayuda detallada
 
 `help` monta la salida con `StringBuffer`. Con `--verbose` muestra el detalle de todos los comandos y con `--command` muestra el de uno solo.
+
+### Tarea 2. Callback `onOutput`
+
+`CommandRunner` puede entregar el resultado a un callback. Si no se configura, sigue usando `print`.

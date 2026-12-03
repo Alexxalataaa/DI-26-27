@@ -6,9 +6,10 @@ import 'arguments.dart';
 import 'exceptions.dart';
 
 class CommandRunner {
-  CommandRunner({this.onError});
+  CommandRunner({this.onOutput, this.onError});
 
   final Map<String, Command> _commands = {};
+  FutureOr<void> Function(String)? onOutput;
   FutureOr<void> Function(Object)? onError;
 
   UnmodifiableSetView<Command> get commands =>
@@ -20,7 +21,12 @@ class CommandRunner {
       final command = results.command;
       if (command != null) {
         final output = await command.run(results);
-        print(output);
+        final handleOutput = onOutput;
+        if (handleOutput == null) {
+          print(output);
+        } else {
+          await handleOutput(output.toString());
+        }
       }
     } on Exception catch (exception) {
       final handleError = onError;
