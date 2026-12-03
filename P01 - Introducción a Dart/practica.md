@@ -154,3 +154,7 @@ La aplicación pasa `print` como callback para mostrar el mensaje cuando el runn
 ### Tarea 3. Exportación de las utilidades
 
 Exporté `console.dart` desde `command_runner.dart` para usar los colores y la extensión desde el ejemplo.
+
+### Tarea 4. Ejemplo `echo`
+
+`echo "hello world goodbye"` mostró las palabras en azul claro, amarillo y rojo. También comprobé que `-b` pone todo el texto en azul y que el comando avisa si falta el texto.
