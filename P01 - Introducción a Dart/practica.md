@@ -216,3 +216,7 @@ Preparé `test/model_test.dart` con las importaciones de los modelos y las rutas
 ### Tarea 3. Datos JSON
 
 Guardé los tres ejemplos del tutorial en `test/test_data`: el resumen de Dart, el extracto de Cat y la respuesta de OpenSearch. Así las pruebas se pueden repetir sin consultar la API.
+
+### Tarea 4. Pruebas de los modelos
+
+Las pruebas comprueban el título canónico del resumen, el título y el extracto de Cat y que OpenSearch empareja correctamente los títulos con sus enlaces.
